@@ -70,3 +70,7 @@ A collection of Generate AI related samples.
 * [Agent to UI Protocol (A2UI)](./samples/protocols/a2ui/)
 * [Universal Commerce Protocol (UCP)](./samples/protocols/ucp/)
 * [Agent Payments Protocol (AP2)](./samples/protocols/ap2/)
+
+## Related Resources
+
+* [Gemini by Example](https://geminibyexample.com) - Annotated, runnable Python examples covering the basics through advanced features of the `google-genai` SDK and Interactions API.
